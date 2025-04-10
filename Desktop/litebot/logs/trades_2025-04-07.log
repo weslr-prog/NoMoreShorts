@@ -1,0 +1,4 @@
+2025-04-07 19:47:14,051 | INFO | AAPL | sell | Qty: 0.010000 | Price: 220.73 | Regime: sideways
+2025-04-07 19:47:14,066 | INFO | AAPL | buy | Qty: 0.010000 | Price: 223.89 | Regime: bear
+2025-04-07 20:02:37,612 | INFO | AAPL | sell | Qty: 18.000000 | Price: 220.73 | Regime: sideways
+2025-04-07 20:02:37,628 | INFO | AAPL | buy | Qty: 17.000000 | Price: 223.89 | Regime: bear

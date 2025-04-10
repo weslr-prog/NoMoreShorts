@@ -1,0 +1,3 @@
+timestamp,price,signal,strategy,pnl,note
+2025-04-06 14:01:10.209385,203.49478744506837,buy,bollinger_band,,
+2025-04-07 14:01:10.209385,188.0974348754883,stop_loss,bollinger_band,-15.788944791900635,Stop Loss

@@ -1,0 +1,29 @@
+{
+    "timestamp": "2025-04-09T19:36:20.250754",
+    "regime": "bull",
+    "weights": {
+        "ema_crossover": 0.3333333333333333,
+        "mean_reversion": 0.3333333333333333,
+        "breakout": 0.3333333333333333
+    },
+    "strategies": {
+        "ema_crossover": {
+            "active": false,
+            "sharpe_ratio": 0,
+            "win_rate": 0.51,
+            "total_return": 0
+        },
+        "mean_reversion": {
+            "active": false,
+            "sharpe_ratio": 0,
+            "win_rate": 0.49,
+            "total_return": 0
+        },
+        "breakout": {
+            "active": false,
+            "sharpe_ratio": 0,
+            "win_rate": 0.55,
+            "total_return": 0
+        }
+    }
+}

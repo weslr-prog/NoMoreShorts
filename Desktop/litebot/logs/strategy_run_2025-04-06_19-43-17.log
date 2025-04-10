@@ -1,0 +1,7 @@
+2025-04-06 19:43:17,641 - core.regime_detector - INFO - Detecting market regime
+2025-04-06 19:43:17,641 - core.regime_detector - INFO - Calculating SMA slope with window=20
+2025-04-06 19:43:17,642 - core.regime_detector - INFO - SMA slope calculated: 135.43860060168825
+2025-04-06 19:43:17,642 - core.regime_detector - INFO - Calculating volatility with window=20
+2025-04-06 19:43:17,643 - core.regime_detector - INFO - Volatility calculated: 0.028433199861811913
+2025-04-06 19:43:17,643 - core.regime_detector - INFO - Slope: 135.43860060168825, Volatility: 0.028433199861811913
+2025-04-06 19:43:17,643 - core.regime_detector - INFO - Detected regime: volatile
