@@ -1,5 +1,0 @@
-timestamp,symbol,signal,qty,price,regime,strategy,pnl
-2025-04-07T12:00:00,BTCUSD,buy,0.01,30000,volatile,breakout,0
-2025-04-07T13:00:00,BTCUSD,sell,0.01,31000,volatile,breakout,100
-2025-04-07T14:00:00,BTCUSD,buy,0.01,31000,stable,ema_crossover,0
-2025-04-07T15:00:00,BTCUSD,sell,0.01,30500,stable,ema_crossover,-50
